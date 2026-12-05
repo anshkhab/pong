@@ -6,4 +6,3 @@ raylib graphics library into WebAssembly, allowing the game to run directly in
 a web browser.
 
 [Link to play Pong](https://anshkhab.github.io/pong/)
- 

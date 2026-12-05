@@ -156,12 +156,6 @@ void InitGame(void) {
 }
 
 void UpdateGame(void) {
-    if (IsKeyPressed(KEY_P)) {
-        SetSoundPitch(SOUND_PADDLE_HIT, 1.0f);
-        PlaySound(SOUND_PADDLE_HIT);
-        TraceLog(LOG_INFO, "Manual sound test triggered");
-    }
-
     if (!game_over) {
         int bottom_racket_boundary = SCREEN_HEIGHT - BORDER_OFFSET -
                                      TOP_BOTTOM_RECT_HEIGHT -
